@@ -1,9 +1,3 @@
 opencv-python
 mediapipe
 numpy
-pandas
-matplotlib
-streamlit
-streamlit-webrtc
-scikit-learn
-av
